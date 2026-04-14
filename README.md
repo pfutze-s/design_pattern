@@ -1,0 +1,1 @@
+repositório criado para compartilhar algumas atividades de design pattern. 
